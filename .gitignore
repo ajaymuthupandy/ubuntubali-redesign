@@ -45,3 +45,6 @@ qa/
 qa-live/
 audit/
 *.png.tmp
+
+.vercel
+.env*
